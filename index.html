@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>台南食品產線人力派遣評估報告</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bg: '#F8FAFC',        // 淺灰白背景
+                        card: '#FFFFFF',      // 純白卡片
+                        text: '#334155',      // 深灰文字 (Slate 700)
+                        primary: '#0369A1',   // 企業深藍 (Sky 700)
+                        accent: '#EA580C',    // 深亮橘 (Orange 600) - 用於強調
+                        border: '#CBD5E1'     // 淺灰邊框
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #F8FAFC; 
+        }
+
+        /* Print Styles - optimized for ink saving */
+        @media print {
+            body {
+                background-color: white !important;
+                color: black !important;
+                font-size: 11pt !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .card-bg {
+                box-shadow: none !important;
+                border: 1px solid #ccc !important;
+            }
+            th {
+                background-color: #f0f0f0 !important;
+                color: black !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-bg text-text text-lg leading-relaxed p-6 md:p-10">
+
+    <!-- Header Section -->
+    <header class="max-w-5xl mx-auto mb-10 border-b-4 border-primary pb-4 flex justify-between items-end">
+        <div>
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-2">台南人力派遣評估報告</h1>
+            <p class="text-primary text-2xl font-bold">針對：食品產線、包裝與理貨需求</p>
+        </div>
+        <button onclick="window.print()" class="no-print bg-primary hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg text-lg transition-colors shadow-lg flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            列印 / 存為 PDF
+        </button>
+    </header>
+
+    <main class="max-w-5xl mx-auto space-y-12">
+
+        <!-- Info Block removed as requested -->
+
+        <!-- Section 1: Vendor List -->
+        <section>
+            <h2 class="text-3xl font-bold text-primary mb-6 flex items-center">
+                <span class="bg-primary w-2 h-10 mr-3 rounded-full"></span>
+                一、推薦廠商總表
+            </h2>
+            <p class="mb-4 text-gray-600">以下精選具備工業區地緣優勢、熟悉食品廠生態之優質廠商。</p>
+
+            <!-- Group 1 -->
+            <div class="mb-8">
+                <h3 class="text-2xl text-accent font-bold mb-4 border-b border-gray-300 pb-2">專精工廠產線、包裝 (建議優先洽詢)</h3>
+                <div class="overflow-x-auto rounded-lg border border-gray-300 shadow-sm">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-primary text-white">
+                                <th class="p-4 border-b border-blue-800 w-1/4">商業名稱</th>
+                                <th class="p-4 border-b border-blue-800 w-1/4">地緣優勢</th>
+                                <th class="p-4 border-b border-blue-800 w-1/3">特色備註</th>
+                                <th class="p-4 border-b border-blue-800">聯絡資訊</th>
+                            </tr>
+                        </thead>
+                        <tbody class="card-bg bg-card divide-y divide-gray-200">
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4">
+                                    <strong class="text-xl text-gray-900">首誠國際</strong>
+                                    <div class="text-sm text-gray-500 mt-1">首誠國際管理顧問</div>
+                                </td>
+                                <td class="p-4">
+                                    <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-base font-medium">永康/新市工業區</span><br>
+                                    <span class="text-sm mt-1 block text-gray-600">位於永大路，支援快速</span>
+                                </td>
+                                <td class="p-4 text-gray-700">明確標榜「食品大廠、冷氣房、包裝」，熟悉食品業生態。</td>
+                                <td class="p-4 font-mono text-lg text-gray-900 font-bold">(06) 204-0501</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4">
+                                    <strong class="text-xl text-gray-900">長宏人力</strong>
+                                    <div class="text-sm text-gray-500 mt-1">長宏人力仲介</div>
+                                </td>
+                                <td class="p-4">
+                                    <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-base font-medium">永康科技工業區</span><br>
+                                    <span class="text-sm mt-1 block text-gray-600">據點在工業區內</span>
+                                </td>
+                                <td class="p-4 text-gray-700">集團規模大，合規性高，適合調度大量產線人力。</td>
+                                <td class="p-4 font-mono text-lg text-gray-900 font-bold">(06) 232-9999</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4">
+                                    <strong class="text-xl text-gray-900">星旺人力</strong>
+                                    <div class="text-sm text-gray-500 mt-1">星旺人力資源</div>
+                                </td>
+                                <td class="p-4">
+                                    <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-base font-medium">永康/鹽行</span><br>
+                                    <span class="text-sm mt-1 block text-gray-600">深耕台南傳產</span>
+                                </td>
+                                <td class="p-4 text-gray-700">明確服務「食品、塑膠、金屬」，適合傳統產線作業。</td>
+                                <td class="p-4 font-mono text-lg text-gray-900 font-bold">(06) 703-0986</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4">
+                                    <strong class="text-xl text-gray-900">吉陞人力</strong>
+                                    <div class="text-sm text-gray-500 mt-1">吉陞人力資源</div>
+                                </td>
+                                <td class="p-4">
+                                    <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-base font-medium">中正南路</span><br>
+                                    <span class="text-sm mt-1 block text-gray-600">近交流道物流區</span>
+                                </td>
+                                <td class="p-4 text-gray-700">專精「理貨、堆疊、分類」，適合後段出貨區。</td>
+                                <td class="p-4 font-mono text-lg text-gray-900 font-bold">詳見官網</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Financial Analysis -->
+        <section>
+            <h2 class="text-3xl font-bold text-primary mb-6 flex items-center">
+                <span class="bg-primary w-2 h-10 mr-3 rounded-full"></span>
+                二、財務結構與成本試算
+            </h2>
+            <div class="card-bg bg-white p-6 rounded-lg mb-6 border border-gray-300 shadow-md">
+                <p class="mb-4 text-gray-800">建議採用 <strong class="text-accent text-2xl">成本加成法 (Cost Plus)</strong> 進行議價。</p>
+                <div class="bg-gray-100 p-4 rounded text-center text-xl font-mono text-blue-800 mb-4 border border-gray-300 font-bold">
+                    報價公式 = (員工實領 + 法定規費) × (1 + 管理服務費率)
+                </div>
+                <ul class="list-disc pl-6 space-y-2 text-gray-700">
+                    <li><strong class="text-gray-900">員工實領 (Direct Cost)：</strong> 基本薪資、加班費。</li>
+                    <li><strong class="text-gray-900">法定成本 (Statutory Cost)：</strong> 約佔薪資 18% ~ 20% (勞保、健保、勞退6%)。此為硬成本，不可刪減。</li>
+                    <li><strong class="text-gray-900">管理服務費 (Markup)：</strong> 派遣公司的毛利。食品產線合理區間為 15% ~ 20%。</li>
+                </ul>
+            </div>
+
+            <!-- Cost Simulation Table -->
+            <h3 class="text-2xl text-accent font-bold mb-4">月薪制成本試算 (日班包裝員 / 月休8天)</h3>
+            <div class="overflow-x-auto rounded-lg border border-gray-300 shadow-sm">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-primary text-white">
+                            <th class="p-4 border-b border-blue-800">項目</th>
+                            <th class="p-4 border-b border-blue-800">預估金額 (TWD)</th>
+                            <th class="p-4 border-b border-blue-800">財務檢核點</th>
+                        </tr>
+                    </thead>
+                    <tbody class="card-bg bg-card divide-y divide-gray-200">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-bold text-gray-900">1. 員工實領 (Pay Rate)</td>
+                            <td class="p-4 font-mono text-xl text-gray-900">$29,500 ~ $31,000</td>
+                            <td class="p-4 text-gray-700">含底薪與全勤，食品廠通常需微幅加給。</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-bold text-gray-900">2. 法定成本 (約20%)</td>
+                            <td class="p-4 font-mono text-xl text-gray-900">$5,900</td>
+                            <td class="p-4 text-red-600 font-bold">風險點：若報價過低，恐有低報勞保風險。</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-bold text-gray-900">3. 管銷費用 (Markup)</td>
+                            <td class="p-4 font-mono text-xl text-gray-900">$4,500 ~ $6,000</td>
+                            <td class="p-4 text-gray-700">派遣公司的利潤，議價空間所在。</td>
+                        </tr>
+                        <tr class="bg-blue-50 border-t-2 border-primary">
+                            <td class="p-4 text-xl font-bold text-primary">4. 企業總支出 (未稅)</td>
+                            <td class="p-4 text-2xl font-bold text-accent font-mono">$39,900 ~ $42,900</td>
+                            <td class="p-4 text-gray-900 font-bold">每人每月發票金額預估。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Section 3 removed as requested -->
+
+    </main>
+    <!-- Footer removed as requested -->
+</body>
